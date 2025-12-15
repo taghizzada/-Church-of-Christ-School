@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa; 
+}
+.text-primary-green {
+    color: #004d40; 
+}
+.bg-primary-green {
+    background-color: #004d40; 
+}
+.text-secondary-gold {
+    color: #58461d; 
+}
+.border-secondary-gold {
+    border-color: #ffb300;
+}
+.hover\:bg-secondary-gold:hover {
+    background-color: #ffb300;
+}
+.separator {
+    width: 100px;
+    height: 4px;
+    background-color: #ffb300;
+    margin: 20px auto;
+    border-radius: 9999px;
+}
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+}
